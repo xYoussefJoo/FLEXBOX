@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexNexus Pro | Advanced Layout Mastery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="flex items-center justify-between">
+        <div class="logo">FLEXNEXUS<span style="color: var(--accent)">PRO</span></div>
+        <ul class="nav-links flex gap-4">
+            <li><a href="#hero">Concept</a></li>
+            <li><a href="#lab">Laboratory</a></li>
+            <li><a href="#mastery">Mastery</a></li>
+            <li><a href="#features">Components</a></li>
+        </ul>
+        <div class="flex items-center gap-4">
+            <span class="inline-flex items-center gap-2" style="font-size: 0.8rem; color: var(--text-muted)">
+                <i class="fa-solid fa-circle" style="color: #10b981; font-size: 0.5rem;"></i> System Active
+            </span>
+            <button class="btn-primary">Launch Dev</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero flex items-center justify-between">
+        <div class="hero-content flex flex-col">
+            <div class="inline-flex items-center gap-2" style="background: rgba(99, 102, 241, 0.1); padding: 0.5rem 1rem; border-radius: 50px; border: 1px solid rgba(99, 102, 241, 0.2); margin-bottom: 2rem; width: fit-content;">
+                <span style="color: var(--primary-light); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Level: Advanced</span>
+            </div>
+            <h1>Architecting <br>The <span style="color: var(--primary)">Responsive</span> Future</h1>
+            <p>Go beyond basic centering. Master nested structures, order management, and self-alignment in a high-fidelity environment.</p>
+            <div class="flex items-center gap-4">
+                <button class="btn-primary">Master Flex</button>
+                <button class="btn-primary" style="background: transparent; border: 1px solid var(--glass-border)">View Modules</button>
+            </div>
+        </div>
+        <div class="hero-visual center-all">
+            <div class="blob"></div>
+            <div class="glass-box center-all">
+                <div class="flex flex-col gap-4 items-center">
+                    <i class="fa-solid fa-cubes-stacked" style="font-size: 4rem; color: var(--primary-light)"></i>
+                    <div class="flex gap-2">
+                        <div style="width: 40px; height: 8px; border-radius: 4px; background: var(--accent)"></div>
+                        <div style="width: 20px; height: 8px; border-radius: 4px; background: var(--glass-border)"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flex Laboratory (Nested Flexbox Mastery) -->
+    <section id="lab" class="lab-section">
+        <div class="flex flex-col items-center gap-4" style="margin-bottom: 4rem; text-align: center;">
+            <h2 style="font-size: 3rem;">The Flex Laboratory</h2>
+            <p style="color: var(--text-muted); max-width: 600px;">Challenge: Analyze the nested flex containers in this dashboard layout. It combines Row, Column, and Auto-centering in a single UI.</p>
+        </div>
+
+        <div class="lab-container flex">
+            <!-- Sidebar -->
+            <aside class="lab-sidebar flex flex-col">
+                <h4 style="margin-bottom: 2rem; color: var(--text-muted)">MANAGEMENT</h4>
+                <div class="sidebar-item flex items-center gap-4">
+                    <i class="fa-solid fa-chart-line"></i> Analytics
+                </div>
+                <div class="sidebar-item flex items-center gap-4" style="background: var(--primary); color: white;">
+                    <i class="fa-solid fa-folder"></i> Projects
+                </div>
+                <div class="sidebar-item flex items-center gap-4">
+                    <i class="fa-solid fa-users"></i> Team
+                </div>
+                <div class="flex-grow"></div>
+                <div class="sidebar-item flex items-center gap-4" style="margin-bottom: 0;">
+                    <i class="fa-solid fa-gear"></i> Settings
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="lab-main flex-1 flex flex-col gap-8">
+                <div class="flex justify-between items-center">
+                    <h3>Project Nexus</h3>
+                    <div class="flex gap-2">
+                        <div class="center-all" style="width: 40px; height: 40px; border-radius: 50%; background: #10b981">YG</div>
+                        <div class="center-all" style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent)">AI</div>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 flex-wrap">
+                    <div class="flex-1 widget" style="min-width: 200px;">
+                        <span style="font-size: 0.8rem; color: var(--text-muted)">EFFICIENCY</span>
+                        <h2 style="margin-top: 0.5rem;">94.2%</h2>
+                    </div>
+                    <div class="flex-1 widget" style="min-width: 200px;">
+                        <span style="font-size: 0.8rem; color: var(--text-muted)">ACTIVE TASKS</span>
+                        <h2 style="margin-top: 0.5rem;">12</h2>
+                    </div>
+                </div>
+
+                <div class="flex-1 widget flex flex-col justify-center items-center gap-4" style="border-style: dashed;">
+                    <i class="fa-solid fa-plus" style="font-size: 2rem; color: var(--text-muted)"></i>
+                    <p style="color: var(--text-muted)">Drop new components here</p>
+                </div>
+            </main>
+
+            <!-- Widgets -->
+            <div class="lab-widgets flex flex-col">
+                <h4 style="margin-bottom: 2rem; color: var(--text-muted)">TIMELINE</h4>
+                <div class="widget">
+                    <p style="font-size: 0.9rem;">Updated Flex Grid</p>
+                    <span style="font-size: 0.75rem; color: var(--text-muted)">2m ago</span>
+                </div>
+                <div class="widget">
+                    <p style="font-size: 0.9rem;">New Glass Texture</p>
+                    <span style="font-size: 0.75rem; color: var(--text-muted)">15m ago</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Mastery (Order & Align-Self) -->
+    <section id="mastery" class="advanced-flex">
+        <div class="control-panel flex flex-col gap-12">
+            <div class="flex justify-between items-end flex-wrap gap-8">
+                <div class="flex flex-col gap-4">
+                    <h2 style="font-size: 2.5rem;">Property Mastery</h2>
+                    <p style="color: var(--text-muted); max-width: 500px;">Learn to manipulate individual items within a flex container using <code>order</code> and <code>align-self</code>.</p>
+                </div>
+                <div class="flex gap-4">
+                    <button class="btn-primary" style="background: var(--accent); box-shadow: 0 4px 12px var(--accent-glow);">Reset Demo</button>
+                </div>
+            </div>
+
+            <div class="demo-box flex items-center justify-around gap-8 flex-wrap">
+                <div class="demo-item center-all" style="order: 2;">2</div>
+                <div class="demo-item center-all" style="order: 1; align-self: flex-start;">1</div>
+                <div class="demo-item center-all" style="order: 3; align-self: flex-end;">3</div>
+            </div>
+            
+            <div class="flex justify-between flex-wrap gap-8">
+                <div class="flex-1" style="border-left: 2px solid var(--accent); padding-left: 1.5rem;">
+                    <h4>Order: 1, 2, 3</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted)">Items are rearranged visually without changing HTML order.</p>
+                </div>
+                <div class="flex-1" style="border-left: 2px solid var(--primary); padding-left: 1.5rem;">
+                    <h4>Align-Self</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted)">Item 1 is at the top, Item 3 at the bottom. Individual control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section id="stats" class="stats flex items-center justify-around flex-wrap gap-12">
+        <div class="stat-item flex flex-col items-center">
+            <h2>500+</h2>
+            <p>UI Patterns</p>
+        </div>
+        <div class="stat-item flex flex-col items-center">
+            <h2>0.2s</h2>
+            <p>Layout Reflow</p>
+        </div>
+        <div class="stat-item flex flex-col items-center">
+            <h2>100%</h2>
+            <p>Responsive</p>
+        </div>
+    </section>
+
+    <!-- Components Grid -->
+    <section id="features" class="features">
+        <div class="flex flex-col items-center gap-4" style="text-align: center;">
+            <h2 style="font-size: 3rem;">Core Components</h2>
+            <p style="color: var(--text-muted); max-width: 600px;">Reusable Flexbox structures for your next project.</p>
+        </div>
+
+        <div class="features-grid flex flex-wrap gap-8">
+            <div class="card flex flex-col flex-1" style="min-width: 320px;">
+                <div class="icon-box center-all"><i class="fa-solid fa-arrows-split-up-and-left"></i></div>
+                <h3>Flex-Basis</h3>
+                <p>Define the initial size of an item before space is distributed. The foundation of fluid design.</p>
+            </div>
+            <div class="card flex flex-col flex-1" style="min-width: 320px;">
+                <div class="icon-box center-all"><i class="fa-solid fa-minimize"></i></div>
+                <h3>Flex-Shrink</h3>
+                <p>Control how items reduce in size when the container is too small. Prevent overflow with grace.</p>
+            </div>
+            <div class="card flex flex-col flex-1" style="min-width: 320px;">
+                <div class="icon-box center-all"><i class="fa-solid fa-maximize"></i></div>
+                <h3>Flex-Grow</h3>
+                <p>The secret to "filling the gap". Tell items exactly how much extra space they should consume.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="flex flex-col gap-12">
+        <div class="footer-content flex justify-between flex-wrap gap-12">
+            <div class="footer-col flex-1" style="min-width: 300px;">
+                <div class="logo" style="margin-bottom: 2rem;">FLEXNEXUS<span style="color: var(--accent)">PRO</span></div>
+                <p style="color: var(--text-muted); max-width: 350px;">The definitive environment for modern web architects. Built with mathematical precision and artistic vision.</p>
+            </div>
+            <div class="footer-col" style="min-width: 150px;">
+                <h4>CURRICULUM</h4>
+                <ul class="flex flex-col gap-4">
+                    <li><a href="#">Basics</a></li>
+                    <li><a href="#">Intermediate</a></li>
+                    <li><a href="#">Advanced</a></li>
+                    <li><a href="#">Expert</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" style="min-width: 150px;">
+                <h4>PLATFORM</h4>
+                <ul class="flex flex-col gap-4">
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Live Editor</a></li>
+                    <li><a href="#">Design Kit</a></li>
+                    <li><a href="#">Templates</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" style="min-width: 150px;">
+                <h4>NETWORK</h4>
+                <ul class="flex flex-col gap-4">
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="flex justify-between items-center flex-wrap gap-8" style="padding-top: 3rem; border-top: 1px solid var(--glass-border)">
+            <p style="color: var(--text-muted); font-size: 0.85rem;">&copy; 2026 FlexNexus Lab. Powered by Flexbox Engine v3.0</p>
+            <div class="flex gap-6" style="color: var(--text-muted); font-size: 1.25rem;">
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-discord"></i>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
